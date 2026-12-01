@@ -6,7 +6,7 @@
         "@stylistic/eslint-plugin": "5.10.0",
         "eslint": "10.15.0",
         "globals": "17.14.0",
-        "tape": "5.10.3",
+        "tape": "5.11.0",
         "web-ext": "10.8.0"
     },
     "license": "MIT",
